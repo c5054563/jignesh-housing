@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Illustration of a Sheffield street: photos coming soon">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4ede1"/><stop offset="1" stop-color="#e9dfcf"/></linearGradient>
+    <pattern id="brick" width="36" height="18" patternUnits="userSpaceOnUse"><rect width="36" height="18" fill="#c2603e"/><path d="M0 17.5h36M18 0v9M0 9h36M9 9v9M27 9v9" stroke="#a24c2e" stroke-width="1.2" opacity=".55"/></pattern>
+    <pattern id="brick2" width="36" height="18" patternUnits="userSpaceOnUse"><rect width="36" height="18" fill="#b98b4e"/><path d="M0 17.5h36M18 0v9M0 9h36M9 9v9M27 9v9" stroke="#8f6a38" stroke-width="1.2" opacity=".5"/></pattern>
+  </defs>
+  <rect width="1200" height="900" fill="url(#sky)"/>
+  <circle cx="930" cy="200" r="90" fill="#e2b97a" opacity=".85"/>
+  <path d="M0 520 C200 470 330 500 470 470 S800 430 1200 480 V900 H0z" fill="#a9bcae" opacity=".45"/>
+  <!-- distant skyline -->
+  <g fill="#3d6b57" opacity=".35"><rect x="80" y="360" width="60" height="200"/><rect x="150" y="320" width="40" height="240"/><rect x="980" y="340" width="70" height="220"/><rect x="1060" y="380" width="50" height="180"/><path d="M820 560V300l30-40 30 40v260z"/></g>
+  <!-- terrace -->
+  <g>
+    <path d="M240 420 L380 330 L520 420 Z" fill="#1e3d34"/>
+    <rect x="250" y="420" width="260" height="330" fill="url(#brick)"/>
+    <path d="M500 420 L640 330 L780 420 Z" fill="#28503f"/>
+    <rect x="510" y="420" width="260" height="330" fill="url(#brick2)"/>
+    <path d="M760 420 L880 345 L1000 420 Z" fill="#1e3d34"/>
+    <rect x="770" y="420" width="220" height="330" fill="url(#brick)"/>
+    <rect x="352" y="300" width="22" height="50" fill="#15211d"/><rect x="612" y="300" width="22" height="50" fill="#15211d"/>
+    <g fill="#fbf8f2" stroke="#15211d" stroke-width="6">
+      <rect x="285" y="460" width="70" height="90" rx="4"/><rect x="405" y="460" width="70" height="90" rx="4"/>
+      <rect x="545" y="460" width="70" height="90" rx="4"/><rect x="665" y="460" width="70" height="90" rx="4"/>
+      <rect x="800" y="460" width="70" height="90" rx="4"/><rect x="900" y="460" width="60" height="90" rx="4"/>
+      <rect x="285" y="600" width="70" height="90" rx="4"/><rect x="545" y="600" width="70" height="90" rx="4"/><rect x="800" y="600" width="70" height="90" rx="4"/>
+    </g>
+    <g stroke="#15211d" stroke-width="4"><path d="M320 460v90M285 505h70M440 460v90M405 505h70M580 460v90M545 505h70M700 460v90M665 505h70M835 460v90M800 505h70M930 460v90M900 505h60"/></g>
+    <rect x="405" y="590" width="70" height="160" rx="35" fill="#1e3d34"/><circle cx="460" cy="675" r="5" fill="#e2b97a"/>
+    <rect x="665" y="590" width="70" height="160" rx="35" fill="#15211d"/><circle cx="720" cy="675" r="5" fill="#e2b97a"/>
+    <rect x="900" y="590" width="60" height="160" rx="30" fill="#28503f"/><circle cx="948" cy="675" r="5" fill="#e2b97a"/>
+  </g>
+  <rect x="0" y="750" width="1200" height="150" fill="#15211d"/>
+  <path d="M0 760h1200" stroke="#e2b97a" stroke-width="4" stroke-dasharray="40 30" opacity=".5"/>
+  <g transform="translate(600 830)" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">
+    <text y="0" font-size="46" fill="#f4ede1" font-style="italic">Photos coming soon</text>
+    <text y="44" font-size="22" fill="#e2b97a" font-family="Helvetica, Arial, sans-serif" letter-spacing="6">THE WICKER · SHEFFIELD</text>
+  </g>
+</svg>
