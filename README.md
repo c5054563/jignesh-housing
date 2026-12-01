@@ -77,3 +77,13 @@ receipts and screenshots in `shots/`, then deletes only its own `e2e-*@example.c
 - Restart only the server (keeps the tunnel and URL): `bash scripts/restart-server.sh`.
 - Maps show an approximate circle, not the exact address. Flat numbers / house numbers are not published.
 - No cron/systemd on this box: after a box reboot run `bash scripts/start-all.sh` again (the quick-tunnel URL will change).
+
+## Deploy on Render (free plan)
+`render.yaml` defines the web service `jignesh-housing` (free plan, Node 22, `npm ci`, `node server.js`, health check `/healthz`).
+On Render there is no `.env` or `ADMIN_PASSWORD.txt`: set these in the Render dashboard (Environment):
+`ADMIN_PASSWORD` (required for /admin), and optionally `WHATSAPP_NUMBER`, `PHONE_DISPLAY`, `LANDLORD_NOTIFY_EMAIL`,
+`NTFY_TOPIC`, `GMAIL_APP_PASSWORD`. Environment variables override `.env`. The server binds `0.0.0.0` when `RENDER` is set
+(Render sets it automatically) and uses Render's `PORT`. Email links use `RENDER_EXTERNAL_URL` (or `PUBLIC_URL`).
+Free plan limits: the service sleeps after 15 minutes without visitors (about a minute to wake), and the SQLite database
+(`data/site.db`: chats, messages, listing status) is wiped on every sleep, restart or deploy. The 7 listings and photos
+are re-created from `seed.js` on every start.
